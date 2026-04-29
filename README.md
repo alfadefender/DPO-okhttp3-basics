@@ -4,13 +4,13 @@
 
 Чтобы запустить сервер:
 
-```bash
+```run
 pip install -r python_server/requirements.txt
 ```
 
 
 
-```bash
+```run
 python python_server/server.py
 ```
 
